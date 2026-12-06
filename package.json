@@ -28,7 +28,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@notionhq/client": "^2.3.0",
+    "@notionhq/client": "^5.0.0",
     "@notionhq/notion-mcp-server": "latest",
     "dotenv": "^16.3.1",
     "mcp-client": "^1.13.1"
