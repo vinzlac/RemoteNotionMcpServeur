@@ -30,7 +30,7 @@
   "dependencies": {
     "@notionhq/client": "^2.3.0",
     "@notionhq/notion-mcp-server": "latest",
-    "dotenv": "^16.3.1",
+    "dotenv": "^18.0.0",
     "mcp-client": "^1.13.1"
   },
   "devDependencies": {
